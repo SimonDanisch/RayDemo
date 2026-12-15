@@ -1,0 +1,87 @@
+{
+    "metadata": {
+        "platform": "linux",
+        "gpu_name": "rtx_4000_ada_generation",
+        "cpu_name": "7900x",
+        "device_name": "rtx_4000_ada_generation",
+        "backend_name": "lava_sw",
+        "version": "1119-j113-filmfix",
+        "renderer": "raymakie",
+        "hw_accel": false,
+        "n_warmup": 1,
+        "n_trials": 3,
+        "timestamp": "2026-11-19 17:35:45",
+        "julia_version": "1.13.2",
+        "cpu_threads": 24
+    },
+    "scenes": {
+        "crown": {
+            "resolution": [
+                1000,
+                1400
+            ],
+            "samples": 16,
+            "max_depth": 100,
+            "hw_accel": false,
+            "timings": [
+                7.605129535,
+                7.476268031,
+                7.479722203
+            ],
+            "median": 7.4797,
+            "min": 7.4763,
+            "max": 7.6051
+        },
+        "bunny_cloud": {
+            "resolution": [
+                1920,
+                1080
+            ],
+            "samples": 8,
+            "max_depth": 50,
+            "hw_accel": false,
+            "timings": [
+                3.940227694,
+                3.947138513,
+                3.945748094
+            ],
+            "median": 3.9457,
+            "min": 3.9402,
+            "max": 3.9471
+        },
+        "killeroo_gold": {
+            "resolution": [
+                1368,
+                1026
+            ],
+            "samples": 32,
+            "max_depth": 5,
+            "hw_accel": false,
+            "timings": [
+                1.467076198,
+                1.467417608,
+                1.467267908
+            ],
+            "median": 1.4673,
+            "min": 1.4671,
+            "max": 1.4674
+        },
+        "materials": {
+            "resolution": [
+                1200,
+                900
+            ],
+            "samples": 10,
+            "max_depth": 50,
+            "hw_accel": false,
+            "timings": [
+                1.302041775,
+                1.111768276,
+                1.111357574
+            ],
+            "median": 1.1118,
+            "min": 1.1114,
+            "max": 1.302
+        }
+    }
+}
